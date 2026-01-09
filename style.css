@@ -1,0 +1,368 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 25px;
+}
+
+.logo h3 {
+    margin: 0;
+    padding-left: 10px;
+    font-size: 20px;
+    display: flex;
+}
+
+nav {
+    flex-grow: 1; 
+    margin-left: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.search-download {
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    width: 170px;
+}
+
+.search-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.search-button img {
+    height: 20px;
+}
+
+.download-button {
+    background-color: #04446e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.download-button:hover {
+    background-color: #005fa3;
+}
+
+.container {
+    text-align: center;
+    margin: 20px;
+    padding-top: 80px; 
+}
+
+.download-section {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.column {
+    margin: 0 20px;
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+
+}
+
+.os-logo {
+    width: 85px;
+    height: auto;
+    margin-left: 30%;
+}
+
+.byside {
+    display: flex
+    ;
+}
+
+.download-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 14px;
+    text-align: center;
+}
+
+.download-icon {
+    width: 20px;
+    height: auto;
+    margin-right: 6px;
+}
+
+.sub-button {
+    background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 12px;
+}
+
+.additional-info {
+    text-align: center;
+    margin: 20px;
+}
+
+.additional-info a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.additional-info .info-columns {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.info-left,
+.info-right {
+    width: 45%;
+    text-align: center;
+}
+
+.links {
+    text-align: center;
+}
+
+.links a {
+    color: #007bff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.links .underline {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    background-color: transparent;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    padding-left: 20px;
+    margin: 40px 148px;
+}
+
+.footer-container ul {
+    display: flex;
+    padding: 10px;
+    text-decoration: none;
+    list-style: none;
+}
+
+.footer-container ul a {
+    margin: 10px;
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.icons {
+    text-align: left;
+    margin-left: 13%;
+    color:#787575;
+    margin-top: 5%;
+}
+
+/* Media query for phone screens */
+@media (max-width: 768px) {
+    header {
+        padding: 10px;
+        position: relative;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100%;
+        padding-bottom: 10px;
+    }
+
+    .logo h3 {
+        font-size: 20px;
+        margin-left: 10px;
+    }
+
+    /* Hide the navigation menu */
+    nav {
+        display: none;
+    }
+
+    /* Hide the search and download buttons */
+    .search-download {
+        display: none;
+    }
+
+    main {
+        padding-top: 20px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .lead {
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .download-section {
+        flex-direction: column;
+        width: 50%;
+        align-items: center;
+    }
+
+    .column {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .os-logo {
+        margin: 0 auto 10px;
+    }
+
+    .byside {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .additional-info .info-columns {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .info-left,
+    .info-right {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Footer aligned to the left side */
+    footer {
+        text-align: left;
+        margin-top: 20px;
+        background-color: transparent;
+        padding: 20px 0;
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 10px;
+        padding-left: 20px;
+        margin: 0;
+    }
+}
+
+
+
+
+  
+  
+  
+  
